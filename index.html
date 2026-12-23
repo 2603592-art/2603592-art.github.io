@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.P. Muslim Pindara Social Welfare Society Samiti, Indore | Samuhik Shadi Sammelan</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cinzel Decorative, Cinzel, Cormorant Garamond, Amiri, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#02140F',
+                        emeraldDeep: '#041F18',
+                        emeraldRoyal: '#062C22',
+                        velvet: '#0A0D0C',
+                        gold: '#D4AF37',
+                        goldLight: '#F5E6B3',
+                        goldAntique: '#9E7B1E',
+                        ivory: '#FAF5E9',
+                        ivoryDark: '#EFE6D2',
+                    },
+                    fontFamily: {
+                        display: ['"Cinzel Decorative"', 'serif'],
+                        cinzel: ['"Cinzel"', 'serif'],
+                        editorial: ['"Cormorant Garamond"', 'serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom 24K Gold Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #02140F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #9E7B1E, #F5E6B3, #D4AF37);
+            border-radius: 999px;
+        }
+
+        /* 24K Metallic Gold Foil Text */
+        .text-gold-foil {
+            background: linear-gradient(135deg, #9E7B1E 0%, #F5E6B3 28%, #D4AF37 52%, #FFF3C4 75%, #9E7B1E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 220% auto;
+            animation: foilShimmer 6s linear infinite;
+        }
+
+        .bg-gold-foil {
+            background: linear-gradient(135deg, #9E7B1E 0%, #D4AF37 35%, #F5E6B3 65%, #D4AF37 100%);
+            background-size: 200% auto;
+            transition: background-position 0.5s ease;
+        }
+        .bg-gold-foil:hover {
+            background-position: right center;
+        }
+
+        @keyframes foilShimmer {
+            to {
+                background-position: 220% center;
+            }
+        }
+
+        /* Islamic Girih / Jali Lattice Watermark Pattern */
+        .bg-obsidian-jali {
+            background-color: #02140F;
+            background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-opacity='0.06' stroke-width='0.8'%3E%3Cpath d='M48 0L96 48L48 96L0 48Z'/%3E%3Ccircle cx='48' cy='48' r='18'/%3E%3Cpath d='M48 14L82 48L48 82L14 48Z'/%3E%3Cpath d='M0 0L24 24M96 0L72 24M96 96L72 72M0 96L24 72'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .bg-ivory-marble {
+            background-color: #FAF5E9;
+            background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239E7B1E' stroke-opacity='0.065' stroke-width='0.6'%3E%3Cpath d='M36 0L72 36L36 72L0 36Z'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Subtle Ambient Light Rays */
+        .light-ray {
+            position: absolute;
+            width: 360px;
+            height: 900px;
+            background: linear-gradient(180deg, rgba(245, 230, 179, 0.08) 0%, rgba(212, 175, 55, 0.02) 55%, transparent 100%);
+            transform: rotate(-28deg);
+            filter: blur(28px);
+            pointer-events: none;
+        }
+
+        /* Royal Arch Border Frame */
+        .royal-arch {
+            border-radius: 9999px 9999px 24px 24px;
+        }
+
+        /* Glassmorphism Obsidian & Gold */
+        .glass-obsidian {
+            background: linear-gradient(145deg, rgba(4, 31, 24, 0.72), rgba(2, 20, 15, 0.85));
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
+        }
+
+        /* Bismillah Glow */
+        .bismillah-glow {
+            text-shadow: 0 0 28px rgba(245, 230, 179, 0.5), 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Preloader Fade */
+        #preloader {
+            transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.85s ease;
+        }
+        #preloader.hidden-loader {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 3D Tilt Card */
+        .tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.25s ease-out, box-shadow 0.35s ease;
+        }
+
+        /* Search Match Highlight */
+        .supporter-highlight {
+            background: linear-gradient(135deg, #02140F 0%, #062C22 100%) !important;
+            border-color: #D4AF37 !important;
+            color: #F5E6B3 !important;
+            box-shadow: 0 0 24px rgba(212, 175, 55, 0.45) !important;
+            transform: translateY(-2px) scale(1.03);
+        }
+
+        /* Toast */
+        #toast {
+            transform: translate(-50%, 100px);
+            opacity: 0;
+            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #toast.show {
+            transform: translate(-50%, 0);
+            opacity: 1;
+        }
+
+        /* Rotating Mandala */
+        @keyframes slowRotate {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+        .mandala-spin {
+            animation: slowRotate 110s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-ivory font-sans antialiased overflow-x-hidden selection:bg-gold selection:text-obsidian">
+
+    <!-- 0. Cinematic Velvet & Gold Preloader (1.5s reveal) -->
+    <div id="preloader" class="fixed inset-0 z-[200] bg-velvet flex items-center justify-center p-4">
+        <div class="max-w-md w-full border border-gold/40 rounded-3xl p-[6px] bg-obsidian shadow-[0_0_80px_rgba(212,175,55,0.2)]">
+            <div class="border border-gold/25 rounded-[20px] py-12 px-6 text-center bg-obsidian-jali">
+                <p class="font-arabic text-4xl sm:text-5xl text-goldLight bismillah-glow mb-3" dir="rtl">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </p>
+                <div class="w-16 h-px bg-gold/60 mx-auto my-5"></div>
+                <p class="font-display text-sm sm:text-base tracking-[0.22em] text-gold-foil font-bold uppercase mb-2">
+                    M.P. Muslim Pindara
+                </p>
+                <p class="font-editorial italic text-ivory/80 text-base mb-7">
+                    Samuhik Shadi Sammelan • Indore
+                </p>
+                <button id="enter-btn" class="px-7 py-2.5 rounded-full bg-gold-foil text-obsidian font-cinzel font-bold text-xs tracking-[0.2em] uppercase shadow-lg hover:brightness-110 transition-all">
+                    Enter Royal Invitation
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Glassmorphic Navigation Bar -->
+    <nav class="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 pt-3">
+        <div class="max-w-6xl mx-auto rounded-2xl glass-obsidian px-4 sm:px-7 py-3 flex items-center justify-between">
+            <!-- Monogram Brand -->
+            <a href="#home" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full p-[1.5px] bg-gold-foil shadow-md shrink-0">
+                    <div class="w-full h-full rounded-full bg-obsidian flex items-center justify-center">
+                        <span class="font-display text-xs font-bold text-goldLight tracking-tighter">MP</span>
+                    </div>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-cinzel font-bold text-goldLight text-xs sm:text-sm tracking-[0.14em] uppercase">Muslim Pindara</span>
+                    <span class="block text-[10px] text-ivory/65 tracking-[0.18em] uppercase">Social Welfare • Indore</span>
+                </div>
+            </a>
+
+            <!-- Desktop Minimal Gold Links -->
+            <div class="hidden lg:flex items-center gap-7 text-xs font-cinzel font-semibold tracking-[0.16em] uppercase text-ivory/85">
+                <a href="#dawat" class="hover:text-goldLight transition-colors">Dawat</a>
+                <a href="#qayadat" class="hover:text-goldLight transition-colors">Qayadat</a>
+                <a href="#khidmat-karta" class="hover:text-goldLight transition-colors">Khidmat Karta</a>
+                <a href="#instagram" class="hover:text-goldLight transition-colors">Instagram</a>
+                <button onclick="shareOnWhatsApp()" class="px-5 py-2 rounded-full bg-gold-foil text-obsidian font-bold text-[11px] tracking-[0.18em] shadow-md hover:brightness-110 transition-all">
+                    RSVP / Share
+                </button>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button id="mobile-menu-btn" aria-label="Open Navigation" class="lg:hidden p-2 rounded-lg text-goldLight border border-gold/25 hover:bg-emeraldRoyal transition-colors">
+                <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden max-w-6xl mx-auto mt-2 rounded-2xl glass-obsidian p-5 flex-col gap-3 text-center font-cinzel text-xs tracking-[0.18em] uppercase">
+            <a href="#dawat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Dawat</a>
+            <a href="#qayadat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Qayadat</a>
+            <a href="#khidmat-karta" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Khidmat Karta</a>
+            <a href="#instagram" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Instagram</a>
+            <button onclick="shareOnWhatsApp()" class="mt-2 w-full py-3 rounded-full bg-gold-foil text-obsidian font-bold tracking-[0.18em]">
+                RSVP / Share Invitation
+            </button>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section: Full-Viewport Royal Arch Frame with 24K Gold Dust Canvas -->
+    <header id="home" class="relative min-h-screen flex items-center justify-center bg-obsidian-jali pt-28 pb-16 px-4 overflow-hidden">
+        <!-- Multi-layered interactive canvas of 24K gold dust embers -->
+        <canvas id="gold-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+        <!-- Ambient Light Rays -->
+        <div class="light-ray -top-32 left-[12%]"></div>
+        <div class="light-ray -top-40 right-[15%] opacity-70"></div>
+
+        <!-- Rotating Islamic Geometric Mandala Watermark -->
+        <svg class="mandala-spin absolute top-1/2 left-1/2 w-[560px] sm:w-[780px] h-[560px] sm:h-[780px] text-gold/[0.055] pointer-events-none" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="0.6">
+            <circle cx="120" cy="120" r="110"/>
+            <circle cx="120" cy="120" r="88"/>
+            <circle cx="120" cy="120" r="64"/>
+            <polygon points="120,12 148,92 228,120 148,148 120,228 92,148 12,120 92,92"/>
+            <polygon points="120,12 148,92 228,120 148,148 120,228 92,148 12,120 92,92" transform="rotate(45 120 120)"/>
+            <polygon points="120,32 140,100 208,120 140,140 120,208 100,140 32,120 100,100" transform="rotate(22.5 120 120)"/>
+        </svg>
+
+        <!-- Royal Arch Framed Hero Content -->
+        <div class="relative z-10 max-w-4xl w-full mx-auto">
+            <div class="royal-arch p-[1.5px] bg-gradient-to-b from-goldLight/70 via-gold/30 to-gold/10 shadow-[0_0_90px_rgba(212,175,55,0.12)]">
+                <div class="royal-arch bg-gradient-to-b from-emeraldDeep/90 via-obsidian/95 to-obsidian px-5 sm:px-12 pt-14 sm:pt-16 pb-12 text-center border border-gold/20">
+
+                    <!-- Shimmering Arabic Bismillah -->
+                    <p class="font-arabic text-4xl sm:text-5xl md:text-6xl text-goldLight bismillah-glow mb-2" dir="rtl">
+                        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+                    </p>
+                    <p class="font-cinzel text-[10px] sm:text-xs tracking-[0.42em] text-gold/85 uppercase mb-7">
+                        In The Name of Allah, The Most Merciful
+                    </p>
+
+                    <!-- Prestige Organizer Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full border border-gold/40 bg-obsidian/70 mb-6">
+                        <span class="w-1.5 h-1.5 rounded-full bg-goldLight animate-pulse"></span>
+                        <span class="font-cinzel text-[10px] sm:text-xs tracking-[0.25em] uppercase text-goldLight">Royal Dawat-e-Aam</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-goldLight animate-pulse"></span>
+                    </div>
+
+                    <!-- Organization Title in Metallic Gold Foil -->
+                    <h1 class="font-display text-2xl sm:text-4xl md:text-5xl font-bold leading-snug tracking-wide text-gold-foil mb-3">
+                        M.P. Muslim Pindara Social Welfare Society Samiti, Indore
+                    </h1>
+
+                    <!-- Ornate Divider -->
+                    <div class="flex items-center justify-center gap-4 my-6">
+                        <div class="h-px w-16 sm:w-28 bg-gradient-to-r from-transparent to-gold"></div>
+                        <svg class="w-6 h-6 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/>
+                        </svg>
+                        <div class="h-px w-16 sm:w-28 bg-gradient-to-l from-transparent to-gold"></div>
+                    </div>
+
+                    <!-- Event Name -->
+                    <h2 class="font-editorial italic text-3xl sm:text-5xl font-semibold text-ivory mb-2">
+                        Samuhik Shadi Sammelan
+                    </h2>
+                    <p class="font-editorial text-lg sm:text-xl text-ivory/75 max-w-xl mx-auto mb-8">
+                        Grand Mass Wedding Ceremony — A Sacred Celebration of Faith, Unity & Blessings
+                    </p>
+
+                    <!-- Event Date Badge & Venue Pill -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-9">
+                        <div class="px-6 py-2.5 rounded-full border border-gold/50 bg-emeraldRoyal/70 font-cinzel text-xs sm:text-sm font-semibold tracking-[0.14em] text-goldLight shadow-inner">
+                            12 January 2027 | Tuesday
+                        </div>
+                        <div class="px-6 py-2.5 rounded-full border border-gold/35 bg-obsidian/80 font-cinzel text-xs sm:text-sm font-medium tracking-[0.12em] text-ivory flex items-center gap-2">
+                            <svg class="w-4 h-4 text-goldLight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Riwaz Marriage Garden, Indore</span>
+                        </div>
+                    </div>
+
+                    <!-- Refined Countdown Timer / Historic Event Badge -->
+                    <div class="max-w-lg mx-auto mb-10">
+                        <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3.5">
+                            <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
+                                <span id="cd-days" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Days</span>
+                            </div>
+                            <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
+                                <span id="cd-hours" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Hours</span>
+                            </div>
+                            <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
+                                <span id="cd-mins" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Mins</span>
+                            </div>
+                            <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
+                                <span id="cd-secs" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Secs</span>
+                            </div>
+                        </div>
+                        <div id="historic-badge" class="hidden rounded-2xl border border-gold/55 bg-gradient-to-r from-obsidian via-emeraldRoyal to-obsidian px-5 py-3.5 shadow-[0_0_25px_rgba(212,175,55,0.2)]">
+                            <span class="block font-cinzel text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-gold-foil">
+                                ✦ Shahi Yaadgar Din — Historic Event ✦
+                            </span>
+                            <span class="block font-editorial italic text-sm sm:text-base text-ivory/80 mt-0.5">
+                                Alhamdulillah • Successfully Held on 12 January 2027 at Riwaz Marriage Garden, Indore
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Two Luxury CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-gold-foil text-obsidian font-cinzel font-bold text-xs tracking-[0.18em] uppercase shadow-[0_10px_30px_rgba(212,175,55,0.3)] hover:brightness-110 transition-all">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            Official Instagram
+                        </a>
+                        <button onclick="shareOnWhatsApp()"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full border border-gold/65 bg-obsidian/70 text-goldLight font-cinzel font-semibold text-xs tracking-[0.18em] uppercase hover:bg-gold/15 transition-all">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                            </svg>
+                            Share Invitation on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute inset-x-0 bottom-0 h-1 bg-gold-foil"></div>
+    </header>
+
+    <!-- 2. Royal Dawat & Shahi Highlights (3 Architectural Arch Cards) -->
+    <section id="dawat" class="py-24 sm:py-32 px-4 bg-ivory-marble text-obsidian relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldAntique mb-2">Shahi Dawat</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-4">Royal Highlights</h2>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="h-px w-14 bg-goldAntique/70"></div>
+                    <svg class="w-5 h-5 text-goldAntique" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/>
+                    </svg>
+                    <div class="h-px w-14 bg-goldAntique/70"></div>
+                </div>
+                <p class="font-editorial italic text-xl sm:text-2xl text-emeraldRoyal mt-5 max-w-2xl mx-auto">
+                    "Assalamu Alaikum wa Rahmatullahi wa Barakatuh — Aap sabhi hazraat ko parivar sahit is barkat bhare Samuhik Nikah mein dil se dawat di jati hai."
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-9 reveal">
+                <!-- Arch Card 1: Sacred Nikah -->
+                <div class="royal-arch p-[1px] bg-gradient-to-b from-gold to-gold/25 shadow-xl hover:-translate-y-2 transition-all duration-500">
+                    <div class="royal-arch bg-white h-full pt-12 pb-10 px-7 text-center">
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-obsidian text-goldLight flex items-center justify-center shadow-lg border border-gold/50">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path d="M12 3c-1.5 2-4 3.5-4 6.5a4 4 0 0 0 8 0C16 6.5 13.5 5 12 3z"/>
+                                <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/>
+                            </svg>
+                        </div>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">Sacred Ceremony</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Samuhik Nikah</h3>
+                        <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
+                        <p class="font-editorial text-lg text-gray-700 leading-relaxed">
+                            A blessed mass wedding ceremony uniting families with dignity, grace, Islamic traditions, and collective prayers.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Arch Card 2: Community Unity -->
+                <div class="royal-arch p-[1px] bg-gradient-to-b from-gold to-gold/25 shadow-xl hover:-translate-y-2 transition-all duration-500">
+                    <div class="royal-arch bg-white h-full pt-12 pb-10 px-7 text-center">
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-obsidian text-goldLight flex items-center justify-center shadow-lg border border-gold/50">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                <circle cx="9" cy="8" r="3"/>
+                                <circle cx="15" cy="8" r="3"/>
+                                <path d="M3 20v-1a4 4 0 0 1 4-4h4"/>
+                                <path d="M13 15h4a4 4 0 0 1 4 4v1"/>
+                            </svg>
+                        </div>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">Ekta & Bhai-Chara</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Community Unity</h3>
+                        <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
+                        <p class="font-editorial text-lg text-gray-700 leading-relaxed">
+                            Strengthening the bonds of brotherhood, mutual support, and noble social welfare across the Muslim Pindara Samaj.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Arch Card 3: Venue -->
+                <div class="royal-arch p-[1px] bg-gradient-to-b from-gold to-gold/25 shadow-xl hover:-translate-y-2 transition-all duration-500">
+                    <div class="royal-arch bg-white h-full pt-12 pb-10 px-7 text-center">
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-obsidian text-goldLight flex items-center justify-center shadow-lg border border-gold/50">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">12 January 2027 | Tuesday</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Riwaz Marriage Garden</h3>
+                        <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
+                        <p class="font-editorial text-lg text-gray-700 leading-relaxed">
+                            Grand royal hospitality at Indore's distinguished venue — welcoming dignitaries, families, and esteemed guests.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Shahi Qayadat (2-Tier Leadership Showcase with 3D Tilt) -->
+    <section id="qayadat" class="py-24 sm:py-32 px-4 bg-obsidian-jali text-ivory relative overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center mb-16 reveal">
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldLight mb-2">Distinguished Leadership</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gold-foil mb-4">Shahi Qayadat</h2>
+                <p class="font-editorial italic text-xl text-ivory/75 max-w-xl mx-auto">
+                    Guided by visionary leaders dedicated to the honor, unity, and progress of the community.
+                </p>
+            </div>
+
+            <!-- TIER 1: Royal Crest Cards (Double Gold Border & 3D Tilt Spotlight) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-14 reveal">
+                <!-- Wasim Ahmad -->
+                <div class="tilt-card rounded-3xl p-[2px] bg-gold-foil shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
+                    <div class="rounded-[22px] p-1.5 bg-obsidian h-full">
+                        <div class="rounded-[18px] border border-gold/45 bg-gradient-to-br from-emeraldDeep via-obsidian to-emeraldRoyal px-7 py-11 text-center relative overflow-hidden h-full">
+                            <div class="w-16 h-16 mx-auto mb-5 rounded-full border border-goldLight/60 bg-gold/10 flex items-center justify-center shadow-[0_0_25px_rgba(212,175,55,0.25)]">
+                                <svg class="w-8 h-8 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
+                                </svg>
+                            </div>
+                            <span class="inline-block px-4 py-1 rounded-full border border-gold/50 bg-gold/10 font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-goldLight mb-4">
+                                Pradesh Adhyaksh
+                            </span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-1">Wasim Ahmad</h3>
+                            <p class="font-editorial italic text-lg text-goldLight/80">State President</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Haji Noshad Ali -->
+                <div class="tilt-card rounded-3xl p-[2px] bg-gold-foil shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
+                    <div class="rounded-[22px] p-1.5 bg-obsidian h-full">
+                        <div class="rounded-[18px] border border-gold/45 bg-gradient-to-br from-emeraldDeep via-obsidian to-emeraldRoyal px-7 py-11 text-center relative overflow-hidden h-full">
+                            <div class="w-16 h-16 mx-auto mb-5 rounded-full border border-goldLight/60 bg-gold/10 flex items-center justify-center shadow-[0_0_25px_rgba(212,175,55,0.25)]">
+                                <svg class="w-8 h-8 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <span class="inline-block px-4 py-1 rounded-full border border-gold/50 bg-gold/10 font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-goldLight mb-4">
+                                Jila Adhyaksh
+                            </span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-1">Haji Noshad Ali</h3>
+                            <p class="font-editorial italic text-lg text-goldLight/80">District President</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 2: Regional Leadership (5 Editorial Arch Cards) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 reveal">
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">HK</div>
+                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Hasar Khan</h4>
+                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Green Park Adhyaksh</p>
+                </div>
+
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">SK</div>
+                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Sabir Khan</h4>
+                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Khajrana Adhyaksh</p>
+                </div>
+
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">JK</div>
+                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Javed Khan</h4>
+                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Aazad Nagar Adhyaksh</p>
+                </div>
+
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">IK</div>
+                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Israr Khan</h4>
+                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Palda Adhyaksh</p>
+                </div>
+
+                <div class="sm:col-span-2 lg:col-span-1 royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">AK</div>
+                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Asfak Khan</h4>
+                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Ekta Nagar Adhyaksh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Searchable Honor Roll (All 23 Vishesh Sahyogi & Khidmat Karta) -->
+    <section id="khidmat-karta" class="py-24 sm:py-32 px-4 bg-ivory-marble text-obsidian">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldAntique mb-2">Luxury Honor Roll</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-3">
+                    Vishesh Sahyogi & Khidmat Karta
+                </h2>
+                <p class="font-editorial italic text-xl text-gray-700 max-w-2xl mx-auto">
+                    With heartfelt gratitude to the 23 honored pillars whose selfless service makes this grand celebration possible.
+                </p>
+            </div>
+
+            <!-- Interactive Search Bar -->
+            <div class="max-w-md mx-auto mb-10 reveal">
+                <div class="relative">
+                    <svg class="w-5 h-5 text-goldAntique absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input id="supporter-search" type="text" placeholder="Search respected name..."
+                           class="w-full pl-12 pr-10 py-3.5 rounded-full bg-white border-2 border-gold/45 text-obsidian placeholder-gray-400 focus:outline-none focus:border-gold shadow-md text-sm font-medium transition-all"/>
+                    <button id="clear-search" class="hidden absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-obsidian">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <p id="search-count" class="text-center font-cinzel text-[11px] tracking-[0.18em] uppercase text-goldAntique mt-3">
+                    Displaying all 23 Honored Contributors
+                </p>
+            </div>
+
+            <!-- Embossed Medallion Grid -->
+            <div id="supporters-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal"></div>
+            <div id="no-results" class="hidden text-center py-10">
+                <p class="font-editorial italic text-xl text-gray-500">No matching name found. Please try another search.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Dedicated Royal Instagram Feature Section -->
+    <section id="instagram" class="py-24 px-4 bg-obsidian-jali text-ivory relative overflow-hidden">
+        <div class="max-w-4xl mx-auto reveal">
+            <div class="rounded-3xl p-[2px] bg-gold-foil shadow-[0_25px_70px_rgba(212,175,55,0.2)]">
+                <div class="rounded-[22px] p-1.5 bg-obsidian">
+                    <div class="rounded-[18px] border border-gold/40 bg-gradient-to-br from-emeraldDeep via-obsidian to-emeraldRoyal px-6 sm:px-14 py-12 sm:py-16 text-center">
+                        <!-- Custom Gold Instagram Glyph -->
+                        <div class="w-20 h-20 mx-auto mb-6 rounded-3xl p-[2px] bg-gold-foil shadow-[0_0_30px_rgba(212,175,55,0.35)]">
+                            <div class="w-full h-full rounded-[22px] bg-obsidian flex items-center justify-center">
+                                <svg class="w-10 h-10 text-goldLight" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <p class="font-cinzel text-[11px] font-bold tracking-[0.32em] uppercase text-goldLight mb-2">
+                            Official Digital Gallery & Updates
+                        </p>
+                        <h2 class="font-display text-2xl sm:text-4xl font-bold text-gold-foil mb-3 break-all">
+                            @muslim.pindhra.socialsociety
+                        </h2>
+                        <p class="font-editorial italic text-lg sm:text-xl text-ivory/80 max-w-xl mx-auto mb-8">
+                            Follow our official Instagram page for royal glimpses, event memories, community initiatives, and live updates.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                            <a href="https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==" target="_blank" rel="noopener noreferrer"
+                               class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold-foil text-obsidian font-cinzel font-bold text-xs tracking-[0.2em] uppercase shadow-lg hover:brightness-110 transition-all">
+                                Follow Official Page
+                            </a>
+                            <button onclick="copyInstaHandle()"
+                                    class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-gold/60 bg-obsidian/70 text-goldLight font-cinzel font-semibold text-xs tracking-[0.2em] uppercase hover:bg-gold/15 transition-all">
+                                Copy Insta Handle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Grand Action Footer -->
+    <footer class="bg-velvet border-t-2 border-gold/60 py-16 px-4 text-center text-ivory">
+        <div class="max-w-4xl mx-auto">
+            <p class="font-arabic text-3xl text-goldLight bismillah-glow mb-4" dir="rtl">
+                جَزَاكُمُ اللَّهُ خَيْرًا
+            </p>
+            <p class="font-editorial italic text-xl sm:text-2xl text-ivory/90 mb-8 max-w-2xl mx-auto">
+                "Aap sabhi se purkhuloos guzarish hai ki is nek aur barkat bhare aayojan ko yaadgar banane mein apni duaayein aur sahyog shamil rakhein."
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-12">
+                <button onclick="copyFullInvite()"
+                        class="w-full sm:w-auto px-7 py-3 rounded-full border border-gold/55 bg-obsidian text-goldLight font-cinzel text-xs font-semibold tracking-[0.16em] uppercase hover:bg-gold/15 transition-all">
+                    Copy Full Invitation Message
+                </button>
+                <button onclick="shareOnWhatsApp()"
+                        class="w-full sm:w-auto px-7 py-3 rounded-full bg-gold-foil text-obsidian font-cinzel text-xs font-bold tracking-[0.16em] uppercase hover:brightness-110 transition-all">
+                    Share on WhatsApp
+                </button>
+                <a href="https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto px-7 py-3 rounded-full border border-gold/40 bg-emeraldDeep/60 text-ivory font-cinzel text-xs font-semibold tracking-[0.16em] uppercase hover:border-goldLight transition-all">
+                    Instagram
+                </a>
+            </div>
+
+            <div class="w-28 h-px bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-7"></div>
+
+            <!-- Regal Closing Seal -->
+            <p class="font-cinzel text-[10px] tracking-[0.35em] uppercase text-gold mb-2">Official Royal Seal</p>
+            <h3 class="font-display text-lg sm:text-2xl font-bold text-gold-foil mb-2">
+                M.P. Muslim Pindara Social Welfare Society Samiti, Indore
+            </h3>
+            <p class="font-editorial text-base text-ivory/70 mb-6">
+                Samuhik Shadi Sammelan • 12 January 2027 | Tuesday • Riwaz Marriage Garden, Indore
+            </p>
+            <p class="text-[11px] text-ivory/40 tracking-wider">
+                © 2026 M.P. Muslim Pindara Social Welfare Society Samiti, Indore. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Luxury Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 z-[150] px-6 py-3 rounded-full bg-obsidian text-goldLight border border-gold shadow-[0_10px_40px_rgba(0,0,0,0.7)] font-cinzel text-xs tracking-[0.14em] flex items-center gap-2.5 pointer-events-none">
+        <svg class="w-4 h-4 text-goldLight shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <span id="toast-msg">Copied!</span>
+    </div>
+
+    <script>
+        /* 0. Cinematic Preloader */
+        const preloader = document.getElementById('preloader');
+        const enterBtn = document.getElementById('enter-btn');
+        function closePreloader() {
+            preloader.classList.add('hidden-loader');
+        }
+        enterBtn.addEventListener('click', closePreloader);
+        setTimeout(closePreloader, 1500);
+
+        /* 1. All 23 Vishesh Sahyogi & Khidmat Karta */
+        const supporters = [
+            "Jakir Khan", "Wahid Khan", "Jahoor Khan", "Mubarik Hafiz",
+            "Aazam Khan", "Sakil Khan", "Firoj Khan", "Noor Khan",
+            "Yunus Sir", "Sharukh Khan", "Rajik Khan", "Afzal",
+            "Amjad Khan", "Yunus Khan", "Nizam Khan", "Nasir Khan",
+            "Bhura Bhai", "Faizan Khan", "Sajjad Khan", "Asar Khan",
+            "Nasar Khan", "Zahid Khan", "Munna Khan"
+        ];
+
+        function getInitials(name) {
+            const p = name.trim().split(/\s+/);
+            return p.length >= 2 ? (p[0][0] + p[1][0]).toUpperCase() : p[0].slice(0, 2).toUpperCase();
+        }
+
+        const grid = document.getElementById('supporters-grid');
+        const searchInput = document.getElementById('supporter-search');
+        const clearBtn = document.getElementById('clear-search');
+        const searchCount = document.getElementById('search-count');
+        const noResults = document.getElementById('no-results');
+
+        function renderSupporters(query = '') {
+            const q = query.trim().toLowerCase();
+            grid.innerHTML = '';
+            let count = 0;
+
+            supporters.forEach(name => {
+                const isMatch = q.length > 0 && name.toLowerCase().includes(q);
+                if (q.length > 0 && !isMatch) return;
+                count++;
+
+                const card = document.createElement('div');
+                card.className = `flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-gold/40 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-lg ${isMatch ? 'supporter-highlight' : ''}`;
+                card.innerHTML = `
+                    <div class="w-11 h-11 rounded-full shrink-0 flex items-center justify-center font-cinzel font-bold text-xs tracking-wider ${isMatch ? 'bg-gold-foil text-obsidian' : 'bg-obsidian text-goldLight border border-gold/50'}">
+                        ${getInitials(name)}
+                    </div>
+                    <div class="min-w-0">
+                        <h4 class="font-editorial text-xl font-bold leading-tight truncate ${isMatch ? 'text-goldLight' : 'text-obsidian'}">${name}</h4>
+                        <p class="font-cinzel text-[9px] tracking-[0.18em] uppercase ${isMatch ? 'text-ivory/80' : 'text-goldAntique'}">Honored Contributor</p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            noResults.classList.toggle('hidden', count > 0);
+            searchCount.textContent = q.length > 0
+                ? `${count} Matching Contributor${count === 1 ? '' : 's'} Found`
+                : `Displaying all ${supporters.length} Honored Contributors`;
+        }
+
+        renderSupporters();
+
+        searchInput.addEventListener('input', e => {
+            clearBtn.classList.toggle('hidden', !e.target.value);
+            renderSupporters(e.target.value);
+        });
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            clearBtn.classList.add('hidden');
+            renderSupporters();
+            searchInput.focus();
+        });
+
+        /* 2. Mobile Menu */
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        mobileBtn.addEventListener('click', () => {
+            const hidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !hidden);
+            mobileMenu.classList.toggle('flex', hidden);
+            iconOpen.classList.toggle('hidden', hidden);
+            iconClose.classList.toggle('hidden', !hidden);
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        /* 3. Countdown Timer -> Switches to "Shahi Yaadgar Din" after 12 Jan 2027 */
+        const targetTime = new Date("January 12, 2027 09:00:00").getTime();
+        function updateCountdown() {
+            const diff = targetTime - Date.now();
+            const gridEl = document.getElementById('countdown-grid');
+            const badgeEl = document.getElementById('historic-badge');
+
+            if (diff <= 0) {
+                gridEl.classList.add('hidden');
+                badgeEl.classList.remove('hidden');
+                return;
+            }
+            document.getElementById('cd-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        /* 4. Toast & Clipboard Helpers */
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3200);
+        }
+
+        function copyText(text, successMsg) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg);
+            } catch (e) {
+                showToast('Unable to copy automatically.');
+            }
+            document.body.removeChild(ta);
+        }
+
+        const fullInvitation = `Assalamu Alaikum wa Rahmatullahi wa Barakatuh!
+
+*M.P. Muslim Pindara Social Welfare Society Samiti, Indore*
+_Samuhik Shadi Sammelan (Grand Mass Wedding Ceremony)_
+
+Date: 12 January 2027 | Tuesday
+Venue: Riwaz Marriage Garden, Indore
+
+Official Instagram: @muslim.pindhra.socialsociety
+https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==
+
+Aap sabhi hazraat ko parivar sahit is barkat bhare Samuhik Nikah mein dil se dawat di jati hai.`;
+
+        function shareOnWhatsApp() {
+            window.open(`https://wa.me/?text=${encodeURIComponent(fullInvitation)}`, '_blank');
+        }
+        function copyFullInvite() {
+            copyText(fullInvitation, 'Full Royal Invitation Copied!');
+        }
+        function copyInstaHandle() {
+            copyText('@muslim.pindhra.socialsociety', 'Instagram Handle Copied!');
+        }
+
+        /* 5. Subtle 3D Tilt on Tier 1 Leadership Cards */
+        document.querySelectorAll('.tilt-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                card.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-4px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg) translateY(0)';
+            });
+        });
+
+        /* 6. Scroll Reveal Observer */
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        /* 7. Interactive 24K Gold Dust Embers Canvas */
+        const canvas = document.getElementById('gold-canvas');
+        const ctx = canvas.getContext('2d');
+        let embers = [];
+
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+        class Ember {
+            constructor() { this.reset(true); }
+            reset(init = false) {
+                this.x = Math.random() * canvas.width;
+                this.y = init ? Math.random() * canvas.height : canvas.height + 10;
+                this.size = Math.random() * 2.4 + 0.8;
+                this.speedY = -(Math.random() * 0.65 + 0.2);
+                this.speedX = (Math.random() - 0.5) * 0.35;
+                this.alpha = Math.random() * 0.65 + 0.18;
+                this.color = Math.random() > 0.45 ? '#F5E6B3' : '#D4AF37';
+            }
+            update() {
+                this.y += this.speedY;
+                this.x += this.speedX;
+                if (this.y < -10) this.reset();
+            }
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = this.alpha;
+                ctx.fillStyle = this.color;
+                ctx.shadowColor = '#D4AF37';
+                ctx.shadowBlur = 10;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+        function initEmbers() {
+            embers = Array.from({ length: Math.min(85, Math.floor(canvas.width / 15)) }, () => new Ember());
+        }
+        function animateEmbers() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            embers.forEach(e => { e.update(); e.draw(); });
+            requestAnimationFrame(animateEmbers);
+        }
+        window.addEventListener('resize', () => { resizeCanvas(); initEmbers(); });
+        window.addEventListener('load', () => { resizeCanvas(); initEmbers(); animateEmbers(); });
+    </script>
+</body>
+</html>
