@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="hi" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M.P. Muslim Pindara Social Welfare Society Samiti, Indore | Samuhik Shadi Sammelan</title>
+    <title>मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी | सामूहिक विवाह सम्मेलन 2027</title>
+    <meta name="description" content="मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी का 11 जोड़ों का सामूहिक विवाह सम्मेलन, 7 जनवरी 2027, रियाज़ मैरिज हॉल, खजराना, इंदौर।">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Cinzel Decorative, Cinzel, Cormorant Garamond, Amiri, Plus Jakarta Sans -->
+    <!-- Google Fonts: Hindi, Latin, and Arabic text families -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <script>
         tailwind.config = {
@@ -29,11 +30,11 @@
                         ivoryDark: '#EFE6D2',
                     },
                     fontFamily: {
-                        display: ['"Cinzel Decorative"', 'serif'],
-                        cinzel: ['"Cinzel"', 'serif'],
-                        editorial: ['"Cormorant Garamond"', 'serif'],
+                        display: ['"Noto Serif Devanagari"', '"Cinzel Decorative"', 'serif'],
+                        cinzel: ['"Noto Sans Devanagari"', '"Cinzel"', 'serif'],
+                        editorial: ['"Noto Serif Devanagari"', '"Cormorant Garamond"', 'serif'],
                         arabic: ['"Amiri"', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        sans: ['"Noto Sans Devanagari"', '"Plus Jakarta Sans"', 'sans-serif'],
                     }
                 }
             }
@@ -173,6 +174,10 @@
         .mandala-spin {
             animation: slowRotate 110s linear infinite;
         }
+
+        html[lang="hi"] [class*="tracking-"] {
+            letter-spacing: normal !important;
+        }
     </style>
 </head>
 <body class="bg-obsidian text-ivory font-sans antialiased overflow-x-hidden selection:bg-gold selection:text-obsidian">
@@ -186,13 +191,13 @@
                 </p>
                 <div class="w-16 h-px bg-gold/60 mx-auto my-5"></div>
                 <p class="font-display text-sm sm:text-base tracking-[0.22em] text-gold-foil font-bold uppercase mb-2">
-                    M.P. Muslim Pindara
+                    मध्य प्रदेश मुस्लिम पिंडारा
                 </p>
                 <p class="font-editorial italic text-ivory/80 text-base mb-7">
-                    Samuhik Shadi Sammelan • Indore
+                    सामूहिक विवाह सम्मेलन • इंदौर
                 </p>
                 <button id="enter-btn" class="px-7 py-2.5 rounded-full bg-gold-foil text-obsidian font-cinzel font-bold text-xs tracking-[0.2em] uppercase shadow-lg hover:brightness-110 transition-all">
-                    Royal Dawat Kholen
+                    आमंत्रण देखें
                 </button>
             </div>
         </div>
@@ -209,25 +214,26 @@
                     </div>
                 </div>
                 <div class="leading-tight">
-                    <span class="block font-cinzel font-bold text-goldLight text-xs sm:text-sm tracking-[0.14em] uppercase">Muslim Pindara</span>
-                    <span class="block text-[10px] text-ivory/65 tracking-[0.18em] uppercase">Social Welfare • Indore</span>
+                    <span class="block font-cinzel font-bold text-goldLight text-xs sm:text-sm tracking-[0.14em]">मुस्लिम पिंडारा</span>
+                    <span class="block text-[10px] text-ivory/65 tracking-[0.18em]">समाज सेवा • इंदौर</span>
                 </div>
             </a>
 
             <!-- Desktop Minimal Gold Links -->
             <div class="hidden lg:flex items-center gap-7 text-xs font-cinzel font-semibold tracking-[0.16em] uppercase text-ivory/85">
-                <a href="#dawat" class="hover:text-goldLight transition-colors">Dawat</a>
-                <a href="#qayadat" class="hover:text-goldLight transition-colors">Qayadat</a>
-                <a href="#khidmat-karta" class="hover:text-goldLight transition-colors">Khidmat Karta</a>
-                <a href="#registration" class="hover:text-goldLight transition-colors">Sahyogi</a>
-                <a href="#instagram" class="hover:text-goldLight transition-colors">Instagram</a>
+                <a href="#dawat" class="hover:text-goldLight transition-colors">आमंत्रण</a>
+                <a href="#qayadat" class="hover:text-goldLight transition-colors">आयोजक</a>
+                <a href="#mehmaan" class="hover:text-goldLight transition-colors">विशिष्ट अतिथि</a>
+                <a href="#khidmat-karta" class="hover:text-goldLight transition-colors">सहयोगी</a>
+                <a href="#registration" class="hover:text-goldLight transition-colors">नाम जोड़ें</a>
+                <a href="#instagram" class="hover:text-goldLight transition-colors">इंस्टाग्राम</a>
                 <button onclick="shareOnWhatsApp()" class="px-5 py-2 rounded-full bg-gold-foil text-obsidian font-bold text-[11px] tracking-[0.18em] shadow-md hover:brightness-110 transition-all">
-                    Share Karein
+                    साझा करें
                 </button>
             </div>
 
             <!-- Mobile Hamburger -->
-            <button id="mobile-menu-btn" aria-label="Open Navigation" class="lg:hidden p-2 rounded-lg text-goldLight border border-gold/25 hover:bg-emeraldRoyal transition-colors">
+            <button id="mobile-menu-btn" aria-label="नेविगेशन खोलें" class="lg:hidden p-2 rounded-lg text-goldLight border border-gold/25 hover:bg-emeraldRoyal transition-colors">
                 <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                 </svg>
@@ -239,13 +245,14 @@
 
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu" class="hidden lg:hidden max-w-6xl mx-auto mt-2 rounded-2xl glass-obsidian p-5 flex-col gap-3 text-center font-cinzel text-xs tracking-[0.18em] uppercase">
-            <a href="#dawat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Dawat</a>
-            <a href="#qayadat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Qayadat</a>
-            <a href="#khidmat-karta" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Khidmat Karta</a>
-            <a href="#registration" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Sahyogi</a>
-            <a href="#instagram" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">Instagram</a>
+            <a href="#dawat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">आमंत्रण</a>
+            <a href="#qayadat" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">आयोजक</a>
+            <a href="#mehmaan" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">विशिष्ट अतिथि</a>
+            <a href="#khidmat-karta" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">सहयोगी</a>
+            <a href="#registration" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">नाम जोड़ें</a>
+            <a href="#instagram" class="mobile-link py-2.5 text-ivory hover:text-goldLight border-b border-gold/15">इंस्टाग्राम</a>
             <button onclick="shareOnWhatsApp()" class="mt-2 w-full py-3 rounded-full bg-gold-foil text-obsidian font-bold tracking-[0.18em]">
-                Dawat Share Karein
+                आमंत्रण साझा करें
             </button>
         </div>
     </nav>
@@ -279,19 +286,19 @@
                         بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
                     </p>
                     <p class="font-cinzel text-[10px] sm:text-xs tracking-[0.42em] text-gold/85 uppercase mb-7">
-                        Allah Ke Naam Se, Jo Bahut Raham Karne Wala Hai
+                        अल्लाह के नाम से, जो बहुत मेहरबान और रहम करने वाला है
                     </p>
 
                     <!-- Prestige Organizer Badge -->
                     <div class="inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full border border-gold/40 bg-obsidian/70 mb-6">
                         <span class="w-1.5 h-1.5 rounded-full bg-goldLight animate-pulse"></span>
-                        <span class="font-cinzel text-[10px] sm:text-xs tracking-[0.25em] uppercase text-goldLight">Shahi Dawat-e-Aam</span>
+                        <span class="font-cinzel text-[10px] sm:text-xs tracking-[0.25em] text-goldLight">दावत-ए-आम</span>
                         <span class="w-1.5 h-1.5 rounded-full bg-goldLight animate-pulse"></span>
                     </div>
 
                     <!-- Organization Title in Metallic Gold Foil -->
                     <h1 class="font-display text-2xl sm:text-4xl md:text-5xl font-bold leading-snug tracking-wide text-gold-foil mb-3">
-                        M.P. Muslim Pindara Social Welfare Society Samiti, Indore
+                        मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी (समिति)
                     </h1>
 
                     <!-- Ornate Divider -->
@@ -305,23 +312,23 @@
 
                     <!-- Event Name -->
                     <h2 class="font-editorial italic text-3xl sm:text-5xl font-semibold text-ivory mb-2">
-                        Samuhik Shadi Sammelan
+                        सामूहिक विवाह सम्मेलन – 2027
                     </h2>
                     <p class="font-editorial text-lg sm:text-xl text-ivory/75 max-w-xl mx-auto mb-8">
-                        Samuhik Shadi — Imaan, Ekta Aur Barkaton Ka Mubarak Tyohaar
+                        11 जोड़ों का सामूहिक निकाह • भाईचारा, इत्तेहाद और सहयोग का पैग़ाम
                     </p>
 
                     <!-- Event Date Badge & Venue Pill -->
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-9">
                         <div class="px-6 py-2.5 rounded-full border border-gold/50 bg-emeraldRoyal/70 font-cinzel text-xs sm:text-sm font-semibold tracking-[0.14em] text-goldLight shadow-inner">
-                            07 January 2027 | Thursday | 6:30 PM
+                            7 जनवरी 2027 | गुरुवार | शाम 6:30 बजे से
                         </div>
                         <div class="px-6 py-2.5 rounded-full border border-gold/35 bg-obsidian/80 font-cinzel text-xs sm:text-sm font-medium tracking-[0.12em] text-ivory flex items-center gap-2">
                             <svg class="w-4 h-4 text-goldLight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                                 <circle cx="12" cy="10" r="3"></circle>
                             </svg>
-                            <span>Riwaz Marriage Garden, Indore</span>
+                            <span>रियाज़ मैरिज हॉल, खजराना, इंदौर</span>
                         </div>
                     </div>
 
@@ -330,27 +337,27 @@
                         <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3.5">
                             <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
                                 <span id="cd-days" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
-                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Din</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] text-ivory/60">दिन</span>
                             </div>
                             <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
                                 <span id="cd-hours" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
-                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Ghante</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] text-ivory/60">घंटे</span>
                             </div>
                             <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
                                 <span id="cd-mins" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
-                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Minute</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] text-ivory/60">मिनट</span>
                             </div>
                             <div class="rounded-xl border border-gold/30 bg-obsidian/70 py-3 px-1">
                                 <span id="cd-secs" class="block font-cinzel text-xl sm:text-3xl font-bold text-goldLight">00</span>
-                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-ivory/60">Second</span>
+                                <span class="text-[9px] sm:text-[10px] tracking-[0.22em] text-ivory/60">सेकंड</span>
                             </div>
                         </div>
                         <div id="historic-badge" class="hidden rounded-2xl border border-gold/55 bg-gradient-to-r from-obsidian via-emeraldRoyal to-obsidian px-5 py-3.5 shadow-[0_0_25px_rgba(212,175,55,0.2)]">
                             <span class="block font-cinzel text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-gold-foil">
-                                ✦ Shahi Yaadgar Din — Historic Event ✦
+                                ✦ यादगार दिन ✦
                             </span>
                             <span class="block font-editorial italic text-sm sm:text-base text-ivory/80 mt-0.5">
-                                Alhamdulillah • Successfully Held on 07 January 2027 at Riwaz Marriage Garden, Indore
+                                अल्हम्दुलिल्लाह • 7 जनवरी 2027 को रियाज़ मैरिज हॉल, खजराना, इंदौर में आयोजित
                             </span>
                         </div>
                     </div>
@@ -362,14 +369,14 @@
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                             </svg>
-                            Official Instagram
+                            आधिकारिक इंस्टाग्राम
                         </a>
                         <button onclick="shareOnWhatsApp()"
                                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full border border-gold/65 bg-obsidian/70 text-goldLight font-cinzel font-semibold text-xs tracking-[0.18em] uppercase hover:bg-gold/15 transition-all">
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
                             </svg>
-                            WhatsApp Par Dawat Share Karein
+                            व्हाट्सऐप पर आमंत्रण साझा करें
                         </button>
                     </div>
                 </div>
@@ -379,12 +386,12 @@
         <div class="absolute inset-x-0 bottom-0 h-1 bg-gold-foil"></div>
     </header>
 
-    <!-- 2. Royal Dawat & Shahi Highlights (3 Architectural Arch Cards) -->
+    <!-- 2. आमंत्रण और सम्मेलन का उद्देश्य -->
     <section id="dawat" class="py-24 sm:py-32 px-4 bg-ivory-marble text-obsidian relative">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-16 reveal">
-                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldAntique mb-2">Shahi Dawat</p>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-4">Khas Highlights</h2>
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] text-goldAntique mb-2">दावत-ए-निकाह एवं इस्तकबाल</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-4">आपका तहेदिल से इस्तकबाल है</h2>
                 <div class="flex items-center justify-center gap-3">
                     <div class="h-px w-14 bg-goldAntique/70"></div>
                     <svg class="w-5 h-5 text-goldAntique" viewBox="0 0 24 24" fill="currentColor">
@@ -393,7 +400,10 @@
                     <div class="h-px w-14 bg-goldAntique/70"></div>
                 </div>
                 <p class="font-editorial italic text-xl sm:text-2xl text-emeraldRoyal mt-5 max-w-2xl mx-auto">
-                    "Assalamu Alaikum wa Rahmatullahi wa Barakatuh — Aap sabhi hazraat ko parivar sahit is barkat bhare Samuhik Nikah mein dil se dawat di jati hai."
+                    "السلام علیکم ورحمۃ اللہ وبرکاتہ — तमाम बुज़ुर्गों, नौजवानों, पदाधिकारियों, कमेटी सदस्यों एवं ख़िदमतगार भाइयों से पुरख़ुलूस गुज़ारिश है कि 11 जोड़ों के सामूहिक निकाह में शिरकत फरमाकर नवविवाहित जोड़ों को अपनी दुआओं से नवाज़ें।"
+                </p>
+                <p class="font-editorial text-lg sm:text-xl text-emeraldRoyal mt-4 max-w-3xl mx-auto">
+                    आपकी मौजूदगी हमारे लिए इज़्ज़त और हौसले का सबब होगी।
                 </p>
             </div>
 
@@ -407,11 +417,11 @@
                                 <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/>
                             </svg>
                         </div>
-                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">Barkat Bhara Nikah</p>
-                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Samuhik Nikah</h3>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] text-goldAntique font-bold mb-2">बरकत भरा निकाह</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">11 जोड़ों का सामूहिक निकाह</h3>
                         <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
                         <p class="font-editorial text-lg text-gray-700 leading-relaxed">
-                            A blessed mass wedding ceremony uniting families with dignity, grace, Islamic traditions, and collective prayers.
+                            परिवारों को इज़्ज़त, गरिमा, इस्लामी परंपराओं और सामूहिक दुआओं के साथ जोड़ने की नेक कोशिश।
                         </p>
                     </div>
                 </div>
@@ -427,11 +437,11 @@
                                 <path d="M13 15h4a4 4 0 0 1 4 4v1"/>
                             </svg>
                         </div>
-                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">Ekta & Bhai-Chara</p>
-                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Samajik Ekta</h3>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] text-goldAntique font-bold mb-2">हमारा मक़सद</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">भाईचारा और इत्तेहाद</h3>
                         <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
                         <p class="font-editorial text-lg text-gray-700 leading-relaxed">
-                            Strengthening the bonds of brotherhood, mutual support, and noble social welfare across the Muslim Pindara Samaj.
+                            बिरादरी में भाईचारा और इत्तेहाद कायम रखना; सामूहिक सहयोग से नेक काम करना, ईमानदारी और पारदर्शिता से समाज की ख़िदमत करना, और गरीब व ज़रूरतमंद परिवारों की मदद करना।
                         </p>
                     </div>
                 </div>
@@ -445,11 +455,11 @@
                                 <circle cx="12" cy="10" r="3"/>
                             </svg>
                         </div>
-                        <p class="font-cinzel text-[10px] tracking-[0.26em] uppercase text-goldAntique font-bold mb-2">07 January 2027 | Thursday | 6:30 PM</p>
-                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">Riwaz Marriage Garden</h3>
+                        <p class="font-cinzel text-[10px] tracking-[0.26em] text-goldAntique font-bold mb-2">दुआ की दरख़्वास्त</p>
+                        <h3 class="font-cinzel text-xl font-bold text-obsidian mb-3">मोहब्बत और बरकत की दुआ</h3>
                         <div class="w-12 h-px bg-gold mx-auto mb-4"></div>
                         <p class="font-editorial text-lg text-gray-700 leading-relaxed">
-                            Indore ke mashhoor wedding venue par shahi hospitality — mehmaan, parivar aur kaifeen ke liye dil se swagat.
+                            अल्लाह तआला सभी जोड़ों को मोहब्बत, बरकत, खुशहाली और आपसी समझ अता फरमाए; इस नेक काम में सहयोग करने वालों की ख़िदमत क़ुबूल फरमाए। आमीन।
                         </p>
                     </div>
                 </div>
@@ -457,101 +467,68 @@
         </div>
     </section>
 
-    <!-- 3. Shahi Qayadat (2-Tier Leadership Showcase with 3D Tilt) -->
+    <!-- 3. सम्मेलन के आयोजक -->
     <section id="qayadat" class="py-24 sm:py-32 px-4 bg-obsidian-jali text-ivory relative overflow-hidden">
         <div class="max-w-6xl mx-auto relative z-10">
             <div class="text-center mb-16 reveal">
-                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldLight mb-2">Hamare Mukhy Qayadat</p>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gold-foil mb-4">Shahi Qayadat</h2>
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] text-goldLight mb-2">आयोजककर्ता</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gold-foil mb-4">सम्मेलन के आयोजक</h2>
                 <p class="font-editorial italic text-xl text-ivory/75 max-w-xl mx-auto">
-                    Guided by visionary leaders dedicated to the honor, unity, and progress of the community.
+                    बिरादरी की ख़िदमत, इत्तेहाद और तरक़्क़ी के लिए समर्पित।
                 </p>
             </div>
-
-            <!-- TIER 1: Royal Crest Cards (Double Gold Border & 3D Tilt Spotlight) -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-14 reveal">
-                <!-- Wasim Ahmad -->
-                <div class="tilt-card rounded-3xl p-[2px] bg-gold-foil shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
-                    <div class="rounded-[22px] p-1.5 bg-obsidian h-full">
-                        <div class="rounded-[18px] border border-gold/45 bg-gradient-to-br from-emeraldDeep via-obsidian to-emeraldRoyal px-7 py-11 text-center relative overflow-hidden h-full">
-                            <div class="w-16 h-16 mx-auto mb-5 rounded-full border border-goldLight/60 bg-gold/10 flex items-center justify-center shadow-[0_0_25px_rgba(212,175,55,0.25)]">
-                                <svg class="w-8 h-8 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
-                                </svg>
-                            </div>
-                            <span class="inline-block px-4 py-1 rounded-full border border-gold/50 bg-gold/10 font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-goldLight mb-4">
-                                Pradesh Adhyaksh
-                            </span>
-                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-1">Wasim Ahmad</h3>
-                            <p class="font-editorial italic text-lg text-goldLight/80">State President</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Haji Noshad Ali -->
-                <div class="tilt-card rounded-3xl p-[2px] bg-gold-foil shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
-                    <div class="rounded-[22px] p-1.5 bg-obsidian h-full">
-                        <div class="rounded-[18px] border border-gold/45 bg-gradient-to-br from-emeraldDeep via-obsidian to-emeraldRoyal px-7 py-11 text-center relative overflow-hidden h-full">
-                            <div class="w-16 h-16 mx-auto mb-5 rounded-full border border-goldLight/60 bg-gold/10 flex items-center justify-center shadow-[0_0_25px_rgba(212,175,55,0.25)]">
-                                <svg class="w-8 h-8 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
-                                </svg>
-                            </div>
-                            <span class="inline-block px-4 py-1 rounded-full border border-gold/50 bg-gold/10 font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-goldLight mb-4">
-                                Jila Adhyaksh
-                            </span>
-                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-1">Haji Noshad Ali</h3>
-                            <p class="font-editorial italic text-lg text-goldLight/80">District President</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">वसीम अहमद</h3><p class="font-cinzel text-xs text-goldLight/85">प्रदेश अध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">हाजी नौशाद अली</h3><p class="font-cinzel text-xs text-goldLight/85">जिला अध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">करीम ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">सम्मेलन कोषाध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">साबिर ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">खजराना अध्यक्ष • बैंक सहयोगी</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">हसर ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">ग्रीन पार्क अध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">जावेद ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">आज़ाद नगर अध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">असफ़ाक़ ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">एकता नगर अध्यक्ष</p></div>
+                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center"><h3 class="font-editorial text-2xl font-semibold text-ivory mb-1">इसरार ख़ान</h3><p class="font-cinzel text-xs text-goldLight/85">पालदा अध्यक्ष</p></div>
             </div>
+            <p class="font-editorial text-xl text-center text-ivory/80 mt-8">इंदौर के सभी कमेटी सदस्यों का विशेष सहयोग।</p>
+        </div>
+    </section>
 
-            <!-- TIER 2: Regional Leadership (5 Editorial Arch Cards) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 reveal">
-                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
-                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">HK</div>
-                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Hasar Khan</h4>
-                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Green Park Adhyaksh</p>
-                </div>
-
-                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
-                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">SK</div>
-                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Sabir Khan</h4>
-                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Khajrana Adhyaksh</p>
-                </div>
-
-                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
-                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">JK</div>
-                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Javed Khan</h4>
-                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Aazad Nagar Adhyaksh</p>
-                </div>
-
-                <div class="royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
-                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">IK</div>
-                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Israr Khan</h4>
-                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Palda Adhyaksh</p>
-                </div>
-
-                <div class="sm:col-span-2 lg:col-span-1 royal-arch glass-obsidian pt-9 pb-7 px-5 text-center hover:border-goldLight hover:-translate-y-1.5 transition-all duration-300">
-                    <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center font-cinzel font-bold text-sm text-goldLight">AK</div>
-                    <h4 class="font-editorial text-2xl font-semibold text-ivory mb-1">Asfak Khan</h4>
-                    <p class="font-cinzel text-[10px] tracking-[0.16em] uppercase text-goldLight/85">Ekta Nagar Adhyaksh</p>
-                </div>
+    <!-- 4. विशिष्ट अतिथि -->
+    <section id="mehmaan" class="py-24 sm:py-28 px-4 bg-obsidian text-ivory">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] text-goldLight mb-2">मेहमाने ख़ुसूसी</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gold-foil">विशिष्ट अतिथि</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">जमील ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">इक़बाल शैख़</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">जलील ख़ान (मुन्ना सेठ)</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">अफ़ज़ल ख़ान (मौलाना)</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">हाजी ग़फ़ूर ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">डॉ. यूसुफ़ ख़ान</h3><p class="text-sm text-goldLight/80">विशिष्ट अतिथि एवं सहयोगी</p></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">रमज़ान ख़ान</h3><p class="text-sm text-goldLight/80">विशिष्ट अतिथि • चंदन नगर सहयोगी</p></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">लतीफ़ ख़ान</h3><p class="text-sm text-goldLight/80">विशिष्ट अतिथि • पूर्व अध्यक्ष</p></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">सेराज ख़ान</h3><p class="text-sm text-goldLight/80">विशिष्ट अतिथि • तोस सहयोगी</p></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">ख़ान साहब</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">हाजी मेराज ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">हाजी मुंशी ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">हाजी अनवर ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">अकबर पटेल</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">उस्मान ख़ान</h3></div>
+                <div class="glass-obsidian rounded-2xl p-5 text-center"><h3 class="font-editorial text-xl font-semibold">रहमान ख़ान</h3></div>
             </div>
         </div>
     </section>
 
-    <!-- 4. Searchable Honor Roll (Vishesh Sahyogi & Khidmat Karta) -->
+    <!-- 5. खोज योग्य विशेष सहयोगी सूची -->
     <section id="khidmat-karta" class="py-24 sm:py-32 px-4 bg-ivory-marble text-obsidian">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-12 reveal">
-                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldAntique mb-2">Sahyogi Samman</p>
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] text-goldAntique mb-2">सहयोगियों का सम्मान</p>
                 <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-3">
-                    Vishesh Sahyogi & Khidmat Karta
+                    विशेष सहयोगी एवं ख़िदमतगार
                 </h2>
                 <p class="font-editorial italic text-xl text-gray-700 max-w-2xl mx-auto">
-                    Samaj ke 40 Vishesh Sahyogiyon aur khidmat karne wale bhaiyon ka dil se shukriya.
+                    इस नेक काम में सहयोग करने वाले सभी भाइयों का दिल से शुक्रिया।
                 </p>
             </div>
 
@@ -562,7 +539,7 @@
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input id="supporter-search" type="text" placeholder="Sahyogi ka naam search karein..."
+                    <input id="supporter-search" type="text" placeholder="सहयोगी का नाम खोजें..."
                            class="w-full pl-12 pr-10 py-3.5 rounded-full bg-white border-2 border-gold/45 text-obsidian placeholder-gray-400 focus:outline-none focus:border-gold shadow-md text-sm font-medium transition-all"/>
                     <button id="clear-search" class="hidden absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-obsidian">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -571,45 +548,45 @@
                     </button>
                 </div>
                 <p id="search-count" class="text-center font-cinzel text-[11px] tracking-[0.18em] uppercase text-goldAntique mt-3">
-                    40 Vishesh Sahyogi Dikhaye Ja Rahe Hain
+                    विशेष सहयोगी
                 </p>
             </div>
 
             <!-- Embossed Medallion Grid -->
             <div id="supporters-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal"></div>
             <div id="no-results" class="hidden text-center py-10">
-                <p class="font-editorial italic text-xl text-gray-500">Matching naam nahi mila. Dusra naam search karein.</p>
+                <p class="font-editorial italic text-xl text-gray-500">कोई नाम नहीं मिला। दूसरा नाम खोजें।</p>
             </div>
         </div>
     </section>
 
-    <!-- 5. Vishesh Sahyogi Details -->
+    <!-- 6. नए सहयोगी का विवरण -->
     <section id="registration" class="py-20 px-4 bg-ivory-marble text-obsidian">
         <div class="max-w-5xl mx-auto reveal">
             <div class="text-center mb-10">
-                <p class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase text-goldAntique mb-2">Vishesh Sahyogi</p>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-3">Sahyogi ki Details</h2>
+                <p class="font-cinzel text-xs font-bold tracking-[0.3em] text-goldAntique mb-2">विशेष सहयोगी</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mb-3">नए सहयोगी का विवरण</h2>
             </div>
 
             <div class="rounded-3xl border border-gold/40 bg-white p-5 sm:p-8 shadow-[0_20px_50px_rgba(2,20,15,0.12)]">
                 <form id="registration-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <input id="helper-name" type="text" required maxlength="80" placeholder="Pura naam"
+                    <input id="helper-name" type="text" required maxlength="80" placeholder="पूरा नाम"
                            class="w-full px-4 py-3 rounded-xl border border-gold/40 focus:outline-none focus:border-gold text-sm"/>
-                    <input id="helper-mobile" type="tel" maxlength="20" placeholder="Mobile number"
+                    <input id="helper-mobile" type="tel" maxlength="20" placeholder="मोबाइल नंबर"
                            class="w-full px-4 py-3 rounded-xl border border-gold/40 focus:outline-none focus:border-gold text-sm"/>
-                    <input id="helper-address" type="text" maxlength="160" placeholder="Pata"
+                    <input id="helper-address" type="text" maxlength="160" placeholder="पता"
                            class="w-full px-4 py-3 rounded-xl border border-gold/40 focus:outline-none focus:border-gold text-sm"/>
-                    <input id="helper-role" type="text" maxlength="80" placeholder="Kaam, jaise: Glass / Painter"
+                    <input id="helper-role" type="text" maxlength="80" placeholder="काम या सहयोग, जैसे: ग्लास / पेंटर"
                            class="w-full px-4 py-3 rounded-xl border border-gold/40 focus:outline-none focus:border-gold text-sm"/>
                     <input id="helper-edit-id" type="hidden"/>
                     <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3">
                         <button type="submit" id="registration-submit"
                                 class="px-7 py-3 rounded-full bg-gold-foil text-obsidian font-cinzel text-xs font-bold tracking-[0.16em] uppercase">
-                            Details Jama Karein
+                            विवरण जमा करें
                         </button>
                         <button type="button" id="registration-cancel"
                                 class="hidden px-7 py-3 rounded-full border border-gold/50 text-obsidian font-cinzel text-xs font-bold tracking-[0.16em] uppercase">
-                            Edit Band Karein
+                            बदलाव रद्द करें
                         </button>
                     </div>
                 </form>
@@ -618,24 +595,24 @@
                     <table class="w-full text-left text-sm">
                         <thead>
                             <tr class="border-b border-gold/30 text-goldAntique font-cinzel text-[10px] uppercase tracking-wider">
-                                <th class="py-3 pr-3">Naam</th>
-                                <th class="py-3 pr-3">Mobile</th>
-                                <th class="py-3 pr-3">Pata</th>
-                                <th class="py-3 pr-3">Kaam</th>
-                                <th class="py-3">Karwahi</th>
+                                <th class="py-3 pr-3">नाम</th>
+                                <th class="py-3 pr-3">मोबाइल</th>
+                                <th class="py-3 pr-3">पता</th>
+                                <th class="py-3 pr-3">काम</th>
+                                <th class="py-3">कार्रवाई</th>
                             </tr>
                         </thead>
                         <tbody id="registration-list"></tbody>
                     </table>
                     <p id="registration-empty" class="py-8 text-center font-editorial italic text-gray-500">
-                        Abhi koi naya naam jama nahi hai.
+                        अभी कोई नया नाम जमा नहीं हुआ है।
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. Dedicated Royal Instagram Feature Section -->
+    <!-- 7. आधिकारिक इंस्टाग्राम -->
     <section id="instagram" class="py-24 px-4 bg-obsidian-jali text-ivory relative overflow-hidden">
         <div class="max-w-4xl mx-auto reveal">
             <div class="rounded-3xl p-[2px] bg-gold-foil shadow-[0_25px_70px_rgba(212,175,55,0.2)]">
@@ -651,23 +628,23 @@
                         </div>
 
                         <p class="font-cinzel text-[11px] font-bold tracking-[0.32em] uppercase text-goldLight mb-2">
-                            Official Digital Gallery & Updates
+                            आधिकारिक डिजिटल गैलरी एवं अपडेट
                         </p>
                         <h2 class="font-display text-2xl sm:text-4xl font-bold text-gold-foil mb-3 break-all">
                             @muslim.pindhra.socialsociety
                         </h2>
                         <p class="font-editorial italic text-lg sm:text-xl text-ivory/80 max-w-xl mx-auto mb-8">
-                            Follow our official Instagram page for royal glimpses, event memories, community initiatives, and live updates.
+                            सम्मेलन की झलकियों, यादों, समाज सेवा और ताज़ा जानकारी के लिए हमारा आधिकारिक इंस्टाग्राम पेज देखें।
                         </p>
 
                         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                             <a href="https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==" target="_blank" rel="noopener noreferrer"
                                class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold-foil text-obsidian font-cinzel font-bold text-xs tracking-[0.2em] uppercase shadow-lg hover:brightness-110 transition-all">
-                                Follow Official Page
+                                आधिकारिक पेज देखें
                             </a>
                             <button onclick="copyInstaHandle()"
                                     class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-gold/60 bg-obsidian/70 text-goldLight font-cinzel font-semibold text-xs tracking-[0.2em] uppercase hover:bg-gold/15 transition-all">
-                                Copy Insta Handle
+                                इंस्टाग्राम नाम कॉपी करें
                             </button>
                         </div>
                     </div>
@@ -676,43 +653,43 @@
         </div>
     </section>
 
-    <!-- 6. Grand Action Footer -->
+    <!-- 8. समापन एवं साझा करने के विकल्प -->
     <footer class="bg-velvet border-t-2 border-gold/60 py-16 px-4 text-center text-ivory">
         <div class="max-w-4xl mx-auto">
             <p class="font-arabic text-3xl text-goldLight bismillah-glow mb-4" dir="rtl">
                 جَزَاكُمُ اللَّهُ خَيْرًا
             </p>
             <p class="font-editorial italic text-xl sm:text-2xl text-ivory/90 mb-8 max-w-2xl mx-auto">
-                "Aap sabhi se purkhuloos guzarish hai ki is nek aur barkat bhare aayojan ko yaadgar banane mein apni duaayein aur sahyog shamil rakhein."
+                "इस नेक काम को यादगार बनाने में अपनी दुआएँ और सहयोग शामिल रखें। अल्लाह तआला सभी नवविवाहित जोड़ों को मोहब्बत, बरकत, खुशहाली और आपसी समझ अता फरमाए। आमीन या रब्बुल आलमीन।"
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-12">
                 <button onclick="copyFullInvite()"
                         class="w-full sm:w-auto px-7 py-3 rounded-full border border-gold/55 bg-obsidian text-goldLight font-cinzel text-xs font-semibold tracking-[0.16em] uppercase hover:bg-gold/15 transition-all">
-                    Copy Full Invitation Message
+                    पूरा आमंत्रण कॉपी करें
                 </button>
                 <button onclick="shareOnWhatsApp()"
                         class="w-full sm:w-auto px-7 py-3 rounded-full bg-gold-foil text-obsidian font-cinzel text-xs font-bold tracking-[0.16em] uppercase hover:brightness-110 transition-all">
-                    Share on WhatsApp
+                    व्हाट्सऐप पर साझा करें
                 </button>
                 <a href="https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==" target="_blank" rel="noopener noreferrer"
                    class="w-full sm:w-auto px-7 py-3 rounded-full border border-gold/40 bg-emeraldDeep/60 text-ivory font-cinzel text-xs font-semibold tracking-[0.16em] uppercase hover:border-goldLight transition-all">
-                    Instagram
+                    इंस्टाग्राम
                 </a>
             </div>
 
             <div class="w-28 h-px bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-7"></div>
 
             <!-- Regal Closing Seal -->
-            <p class="font-cinzel text-[10px] tracking-[0.35em] uppercase text-gold mb-2">Official Royal Seal</p>
+            <p class="font-cinzel text-[10px] tracking-[0.35em] text-gold mb-2">आधिकारिक मुहर</p>
             <h3 class="font-display text-lg sm:text-2xl font-bold text-gold-foil mb-2">
-                M.P. Muslim Pindara Social Welfare Society Samiti, Indore
+                मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी (समिति), इंदौर
             </h3>
             <p class="font-editorial text-base text-ivory/70 mb-6">
-                Samuhik Shadi Sammelan • 07 January 2027 | Thursday • 6:30 PM • Riwaz Marriage Garden, Indore
+                सामूहिक विवाह सम्मेलन • 7 जनवरी 2027 | गुरुवार • शाम 6:30 बजे से • रियाज़ मैरिज हॉल, खजराना, इंदौर
             </p>
             <p class="text-[11px] text-ivory/40 tracking-wider">
-                © 2026 M.P. Muslim Pindara Social Welfare Society Samiti, Indore. All Rights Reserved.
+                © 2026 मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी, इंदौर। सर्वाधिकार सुरक्षित।
             </p>
         </div>
     </footer>
@@ -722,7 +699,7 @@
         <svg class="w-4 h-4 text-goldLight shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
         </svg>
-        <span id="toast-msg">Copied!</span>
+        <span id="toast-msg">कॉपी हो गया!</span>
     </div>
 
     <script>
@@ -739,46 +716,54 @@
 
         /* 1. Vishesh Sahyogi & Khidmat Karta */
         const baseSupporters = [
-            { name: "Jakir Khan", role: "Honored Contributor" },
-            { name: "Wahid Khan", role: "Honored Contributor" },
-            { name: "Jahoor Khan", role: "Honored Contributor" },
-            { name: "Mubarik Hafiz", role: "Honored Contributor" },
-            { name: "Aazam Khan", role: "Honored Contributor" },
-            { name: "Sakil Khan", role: "Honored Contributor" },
-            { name: "Firoj Khan", role: "Honored Contributor" },
-            { name: "Noor Khan", role: "Honored Contributor" },
-            { name: "Yunus Sir", role: "Honored Contributor" },
-            { name: "Sharukh Khan", role: "Honored Contributor" },
-            { name: "Rajik Khan", role: "Honored Contributor" },
-            { name: "Afzal", role: "Honored Contributor" },
-            { name: "Amjad Khan", role: "Honored Contributor" },
-            { name: "Yunus Khan", role: "Honored Contributor" },
-            { name: "Nizam Khan", role: "Honored Contributor" },
-            { name: "Nasir Khan", role: "Honored Contributor" },
-            { name: "Bhura Bhai", role: "Honored Contributor" },
-            { name: "Faizan Khan", role: "Honored Contributor" },
-            { name: "Sajjad Khan", role: "Honored Contributor" },
-            { name: "Asar Khan", role: "Honored Contributor" },
-            { name: "Nasar Khan", role: "Honored Contributor" },
-            { name: "Zahid Khan", role: "Honored Contributor" },
-            { name: "Munna Khan", role: "Honored Contributor" },
-            { name: "Vahid Khan", role: "Honored Contributor" },
-            { name: "Sabir Khan", role: "Bank" },
-            { name: "Almin Khan", role: "Glass" },
-            { name: "Ishaq", role: "Painter" },
-            { name: "Seraj", role: "TOS" },
-            { name: "Annu Bhai", role: "Glass" },
-            { name: "Sajid", role: "Property Broker" },
-            { name: "Hasil", role: "Glass" },
-            { name: "Siraj Chandan Nagar", role: "Honored Contributor" },
-            { name: "Ramjan Khan Chandan Nagar", role: "Honored Contributor" },
-            { name: "Sakir LED", role: "Honored Contributor" },
-            { name: "Mubarik Pantar", role: "Honored Contributor" },
-            { name: "Latif Khan", role: "Old Adhyakh" },
-            { name: "Aman Khan", role: "Honored Contributor" },
-            { name: "Zaid Khan", role: "Honored Contributor" },
-            { name: "Arshad Khan", role: "Honored Contributor" },
-            { name: "Tahir Khan", role: "Honored Contributor" }
+            { name: "वहीद भाई (पप्पू)", role: "उपाध्यक्ष एवं सहयोगी" },
+            { name: "जहूर ख़ान", role: "सहसचिव" },
+            { name: "ज़ाकिर ख़ान", role: "कोषाध्यक्ष" },
+            { name: "आज़म ख़ान", role: "प्रभारी" },
+            { name: "निज़ाम ख़ान", role: "विशेष सहयोगी" },
+            { name: "ख़लील ख़ान", role: "विशेष सहयोगी" },
+            { name: "साजिद ख़ान", role: "विशेष सहयोगी" },
+            { name: "राजिक़ ख़ान", role: "विशेष सहयोगी" },
+            { name: "शाहरुख़ ख़ान", role: "विशेष सहयोगी" },
+            { name: "असर ख़ान", role: "विशेष सहयोगी" },
+            { name: "यूनुस ख़ान", role: "विशेष सहयोगी" },
+            { name: "नासीर ख़ान", role: "विशेष सहयोगी" },
+            { name: "हाफ़िज़ मुबारिक", role: "विशेष सहयोगी" },
+            { name: "फ़िरोज़ ख़ान", role: "सीसीटीवी सहयोगी" },
+            { name: "नूर ख़ान", role: "विशेष सहयोगी" },
+            { name: "सकील ख़ान", role: "विशेष सहयोगी" },
+            { name: "अमजद शेख़ (गुड्डू भाई)", role: "विशेष सहयोगी" },
+            { name: "अजमत शेख़", role: "विशेष सहयोगी" },
+            { name: "मुजाहिद ख़ान", role: "विशेष सहयोगी" },
+            { name: "आलमीन ख़ान", role: "विशेष सहयोगी" },
+            { name: "वसीम ख़ान", role: "विशेष सहयोगी" },
+            { name: "इशाक़", role: "पेंटर" },
+            { name: "मुबारक ख़ान", role: "पेंटर" },
+            { name: "आशिफ़ ख़ान", role: "विशेष सहयोगी" },
+            { name: "अकरम ख़ान", role: "विशेष सहयोगी" },
+            { name: "मजीद ख़ान", role: "विशेष सहयोगी" },
+            { name: "अकील ख़ान", role: "विशेष सहयोगी" },
+            { name: "रफ़ीक़ ख़ान", role: "विशेष सहयोगी" },
+            { name: "हायाद ख़ान", role: "विशेष सहयोगी" },
+            { name: "साक़िर ख़ान", role: "एलईडी सहयोगी" },
+            { name: "मोनू ख़ान", role: "विशेष सहयोगी" },
+            { name: "अफ़ज़ल ख़ान (पेंटर)", role: "पेंटर" },
+            { name: "अन्नू भाई", role: "फेब्रिकेशन" },
+            { name: "इमरान ख़ान", role: "पेंटर" },
+            { name: "ज़ाहिद ख़ान", role: "विशेष सहयोगी" },
+            { name: "इख़लास ख़ान (गोलू)", role: "विशेष सहयोगी" },
+            { name: "मक़सूद ख़ान", role: "विशेष सहयोगी" },
+            { name: "आशिफ़ भाई (महू)", role: "विशेष सहयोगी" },
+            { name: "इरफ़ान ख़ान", role: "बैंक सहयोगी" },
+            { name: "सादिक़ ख़ान", role: "मोबाइल सहयोगी • सहसचिव" },
+            { name: "रहीस ख़ान", role: "उपाध्यक्ष" },
+            { name: "मुज़फ्फ़र ख़ान", role: "विशेष सहयोगी" },
+            { name: "भय्यू भाई", role: "विशेष सहयोगी" },
+            { name: "मुस्तकीम पटेल", role: "विशेष सहयोगी" },
+            { name: "अफ़ज़ल (भुवनिया)", role: "विशेष सहयोगी" },
+            { name: "सहीद ख़ान", role: "विशेष सहयोगी" },
+            { name: "समीर ख़ान", role: "उपाध्यक्ष" },
+            { name: "खादिम ख़ान", role: "फर्नीचर सहयोगी" }
         ];
         const registrationStorageKey = "pindara-helper-registrations";
         let registrations = [];
@@ -788,11 +773,37 @@
         } catch (error) {
             registrations = [];
         }
+        function normalizePersonName(name) {
+            return String(name || '')
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f\u093c]/g, '')
+                .toLocaleLowerCase('hi')
+                .replace(/^\s*(?:डॉ\.?\s*|हाजी\s*)/u, '')
+                .replace(/[^\p{L}\p{N}]/gu, '');
+        }
+
+        const featuredNameKeys = new Set(
+            [...document.querySelectorAll('#qayadat h3, #mehmaan h3')]
+                .map(person => normalizePersonName(person.textContent))
+        );
+        const knownNameKeys = new Set(featuredNameKeys);
+        const uniqueBaseSupporters = baseSupporters.filter(({ name }) => {
+            const key = normalizePersonName(name);
+            if (!key || knownNameKeys.has(key)) return false;
+            knownNameKeys.add(key);
+            return true;
+        });
+        registrations = registrations.filter(registration => {
+            const key = normalizePersonName(registration.name);
+            if (!key || knownNameKeys.has(key)) return false;
+            knownNameKeys.add(key);
+            return true;
+        });
         let supporters = [
-            ...baseSupporters,
+            ...uniqueBaseSupporters,
             ...registrations.map(registration => ({
                 name: registration.name,
-                role: registration.role || "Honored Contributor"
+                role: registration.role || "विशेष सहयोगी"
             }))
         ];
 
@@ -834,8 +845,8 @@
 
             noResults.classList.toggle('hidden', count > 0);
             searchCount.textContent = q.length > 0
-                ? `${count} Sahyogi Mile`
-                : `Kul ${supporters.length} Vishesh Sahyogi`;
+                ? `${count} सहयोगी मिले`
+                : `कुल ${supporters.length} विशेष सहयोगी`;
         }
 
         renderSupporters();
@@ -870,10 +881,10 @@
         function saveRegistrations() {
             localStorage.setItem(registrationStorageKey, JSON.stringify(registrations));
             supporters = [
-                ...baseSupporters,
+                ...uniqueBaseSupporters,
                 ...registrations.map(registration => ({
                     name: registration.name,
-                    role: registration.role || "Honored Contributor"
+                    role: registration.role || "विशेष सहयोगी"
                 }))
             ];
             renderSupporters(searchInput.value);
@@ -882,7 +893,7 @@
         function resetRegistrationForm() {
             registrationForm.reset();
             document.getElementById('helper-edit-id').value = '';
-            registrationSubmit.textContent = 'Details Jama Karein';
+            registrationSubmit.textContent = 'विवरण जमा करें';
             registrationCancel.classList.add('hidden');
         }
 
@@ -899,8 +910,8 @@
                     <td class="py-3 pr-3">${escapeHtml(registration.address)}</td>
                     <td class="py-3 pr-3">${escapeHtml(registration.role)}</td>
                     <td class="py-3 whitespace-nowrap">
-                        <button type="button" data-edit-id="${registration.id}" class="mr-2 text-goldAntique font-bold hover:text-obsidian">Badlein</button>
-                        <button type="button" data-delete-id="${registration.id}" class="text-red-700 font-bold hover:text-red-950">Hatayein</button>
+                        <button type="button" data-edit-id="${registration.id}" class="mr-2 text-goldAntique font-bold hover:text-obsidian">बदलें</button>
+                        <button type="button" data-delete-id="${registration.id}" class="text-red-700 font-bold hover:text-red-950">हटाएँ</button>
                     </td>
                 `;
                 registrationList.appendChild(row);
@@ -920,14 +931,27 @@
 
             if (!entry.name) return;
 
+            const nameKey = normalizePersonName(entry.name);
+            const isDuplicate = featuredNameKeys.has(nameKey) || supporters.some(supporter =>
+                normalizePersonName(supporter.name) === nameKey &&
+                !registrations.some(registration =>
+                    registration.id === editId &&
+                    normalizePersonName(registration.name) === nameKey
+                )
+            );
+            if (isDuplicate) {
+                showToast('यह नाम पहले से सूची में है।');
+                return;
+            }
+
             if (editId) {
                 registrations = registrations.map(registration =>
                     registration.id === editId ? entry : registration
                 );
-                showToast('Details badal gayi');
+                showToast('विवरण बदल गया।');
             } else {
                 registrations.push(entry);
-                showToast('Details jama ho gayi');
+                showToast('विवरण जमा हो गया।');
             }
 
             saveRegistrations();
@@ -949,7 +973,7 @@
                 document.getElementById('helper-mobile').value = registration.mobile;
                 document.getElementById('helper-address').value = registration.address;
                 document.getElementById('helper-role').value = registration.role;
-                registrationSubmit.textContent = 'Details Badlein';
+                registrationSubmit.textContent = 'विवरण बदलें';
                 registrationCancel.classList.remove('hidden');
                 document.getElementById('registration').scrollIntoView({ behavior: 'smooth' });
             }
@@ -958,7 +982,7 @@
                 registrations = registrations.filter(item => item.id !== deleteButton.dataset.deleteId);
                 saveRegistrations();
                 renderRegistrationList();
-                showToast('Naam hata diya');
+                showToast('नाम हटा दिया गया।');
             }
         });
 
@@ -1023,33 +1047,44 @@
                 document.execCommand('copy');
                 showToast(successMsg);
             } catch (e) {
-                showToast('Unable to copy automatically.');
+                showToast('स्वचालित रूप से कॉपी नहीं हो सका।');
             }
             document.body.removeChild(ta);
         }
 
-        const fullInvitation = `Assalamu Alaikum wa Rahmatullahi wa Barakatuh!
+        const fullInvitation = `بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
 
-*M.P. Muslim Pindara Social Welfare Society Samiti, Indore*
-_Samuhik Shadi Sammelan (Grand Mass Wedding Ceremony)_
+السلام علیکم ورحمۃ اللہ وبرکاتہ
 
-Date: 07 January 2027 | Thursday
-Time: 6:30 PM
-Venue: Riwaz Marriage Garden, Indore
+मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी (समिति)
+सामूहिक विवाह सम्मेलन – 2027
 
-Official Instagram: @muslim.pindhra.socialsociety
+11 जोड़ों का सामूहिक निकाह
+दिनांक: 7 जनवरी 2027, गुरुवार
+समय: शाम 6:30 बजे से
+स्थान: रियाज़ मैरिज हॉल, खजराना, इंदौर
+
+मुस्लिम पिंडारा बिरादरी के तमाम बुज़ुर्गों, नौजवानों, पदाधिकारियों, कमेटी सदस्यों एवं ख़िदमतगार भाइयों से पुरख़ुलूस गुज़ारिश है कि सम्मेलन में शिरकत फरमाकर नवविवाहित जोड़ों को अपनी दुआओं से नवाज़ें।
+
+हमारा मक़सद: बिरादरी में भाईचारा और इत्तेहाद कायम रखना, सामूहिक सहयोग से नेक काम करना, ईमानदारी और पारदर्शिता के साथ समाज की ख़िदमत करना, और गरीब व ज़रूरतमंद परिवारों की मदद करना।
+
+दुआ की दरख़्वास्त: अल्लाह तआला सभी नवविवाहित जोड़ों को मोहब्बत, बरकत, खुशहाली और आपसी समझ अता फरमाए। इस नेक काम में सहयोग करने वालों की ख़िदमत क़ुबूल फरमाए। आमीन या रब्बुल आलमीन।
+
+आयोजक: मध्य प्रदेश मुस्लिम पिंडारा सोशल वेलफेयर सोसाइटी (समिति)
+प्रदेश अध्यक्ष, जिला अध्यक्ष, समस्त पदाधिकारी, आयोजक एवं इंदौर कमेटी के सभी सदस्य।
+
+आधिकारिक इंस्टाग्राम: @muslim.pindhra.socialsociety
 https://www.instagram.com/muslim.pindhra.socialsociety?gwpx=MThjbW12N2k2bThqYQ==
-
-Aap sabhi hazraat ko parivar sahit is barkat bhare Samuhik Nikah mein dil se dawat di jati hai.`;
+`;
 
         function shareOnWhatsApp() {
             window.open(`https://wa.me/?text=${encodeURIComponent(fullInvitation)}`, '_blank');
         }
         function copyFullInvite() {
-            copyText(fullInvitation, 'Full Royal Invitation Copied!');
+            copyText(fullInvitation, 'पूरा आमंत्रण कॉपी हो गया!');
         }
         function copyInstaHandle() {
-            copyText('@muslim.pindhra.socialsociety', 'Instagram Handle Copied!');
+            copyText('@muslim.pindhra.socialsociety', 'इंस्टाग्राम नाम कॉपी हो गया!');
         }
 
         /* 5. Subtle 3D Tilt on Tier 1 Leadership Cards */
